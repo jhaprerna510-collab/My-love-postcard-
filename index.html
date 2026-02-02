@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Love Postcards 💌</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Vintage Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #f7efe5;
+      font-family: 'Playfair Display', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      display: none;
+      background: #fffaf2;
+      border-radius: 16px;
+      padding: 25px;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: fade 0.6s ease-in;
+    }
+
+    .card.active {
+      display: block;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      color: #8b5e3c;
+      font-size: 26px;
+    }
+
+    p {
+      color: #5c4033;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 18px;
+      background: #c97c5d;
+      border: none;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #a85f44;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 12px;
+    }
+
+    .parrots {
+      font-size: 32px;
+      margin-top: 10px;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- CARD 1 -->
+  <div class="card active">
+    <h1>Hey You 💌</h1>
+    <p>
+      This is a little postcard world I made just for you.  
+      Because loving you feels warm, calm, and forever.
+    </p>
+    <div class="parrots">🦜💋🦜</div>
+    <button onclick="nextCard()">Click me if you want a hug 🤍</button>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <h1>A Hug for You 🫂</h1>
+    <p>
+      If you were here right now,  
+      I’d hug you tight and never let go.  
+      You feel like home to me.
+    </p>
+    <img src="comic1.jpg" alt="Our comic moment">
+    <button onclick="nextCard()">Click me if you miss me 🥺</button>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card">
+    <h1>I Miss You 🤍</h1>
+    <p>
+      Even on busy days,  
+      my heart looks for you.  
+      I want to see you smiling… always.
+    </p>
+    <img src="comic2.jpg" alt="Us together">
+    <button onclick="nextCard()">Click me if you want love 💖</button>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="card">
+    <h1>My Love 💕</h1>
+    <p>
+      I love you deeply, gently, endlessly.  
+      I’ll stand by your side in every phase of life.  
+      I’m so blessed to have you.
+    </p>
+    <img src="comic3.jpg" alt="Love moments">
+    <div class="parrots">🦜💋🦜</div>
+    <button onclick="nextCard()">One last thing 💌</button>
+  </div>
+
+  <!-- CARD 5 -->
+  <div class="card">
+    <h1>Always Yours 🤍</h1>
+    <p>
+      No matter where life takes us,  
+      my heart chooses you.  
+      Today. Tomorrow. Always.
+    </p>
+    <p><strong>— Your Girl 💖</strong></p>
+  </div>
+
+<script>
+  let current = 0;
+  const cards = document.querySelectorAll('.card');
+
+  function nextCard() {
+    cards[current].classList.remove('active');
+    current++;
+    cards[current].classList.add('active');
+  }
+</script>
+
+</body>
+</html>
